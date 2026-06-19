@@ -1,0 +1,24 @@
+{
+  "name": "cf-coach-backend",
+  "version": "1.0.0",
+  "description": "Backend proxy and data processor for Codeforces Coach",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "list-models": "node listModels.js",
+    "test-gemini": "node testGemini.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "better-sqlite3": "^12.10.0",
+    "canvas": "^3.2.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

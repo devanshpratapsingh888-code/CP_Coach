@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/share/:handle", "destination": "/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
